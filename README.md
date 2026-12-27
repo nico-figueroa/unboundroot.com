@@ -152,6 +152,6 @@ Use `npm run watch:css` while editing the site's styles.
 
 ## License and usage
 
-© 2026 Unbound Root. All rights reserved.
+© 2027 Unbound Root. All rights reserved.
 
 This project is for business, educational, and informational use related to the Unbound Root brand and site. Reproduction, redistribution, or reuse of the branding, design, or content without permission is not allowed.
